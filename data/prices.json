@@ -1,8 +1,45 @@
 {
   "schema_version": 1,
   "source": "petrolimex+vnexpress",
-  "generated_at": "2026-11-19T19:49:37+07:00",
+  "generated_at": "2026-11-26T21:58:15+07:00",
   "periods": [
+    {
+      "effective_at": "2026-11-26T15:00:00+07:00",
+      "source": "petrolimex",
+      "source_url": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-26-11-2026.html",
+      "prices": [
+        {
+          "code": "DIESEL_0001S",
+          "region1": 27060,
+          "region2": 27600
+        },
+        {
+          "code": "DIESEL_005S",
+          "region1": 24960,
+          "region2": 25450
+        },
+        {
+          "code": "E10_RON95_III",
+          "region1": 19050,
+          "region2": 19430
+        },
+        {
+          "code": "E10_RON95_V",
+          "region1": 21050,
+          "region2": 21470
+        },
+        {
+          "code": "E5_RON92",
+          "region1": 18390,
+          "region2": 18750
+        },
+        {
+          "code": "KEROSENE",
+          "region1": 24290,
+          "region2": 24770
+        }
+      ]
+    },
     {
       "effective_at": "2026-11-19T15:00:00+07:00",
       "source": "petrolimex",
